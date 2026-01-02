@@ -1,0 +1,37 @@
+body {
+    background-color: #f0f2f5; /* পেজের ব্যাকগ্রাউন্ড হালকা ধূসর */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 20px;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto; /* কন্টেইনার মাঝখানে রাখার জন্য */
+}
+
+.article {
+    /* Box Model Settings */
+    background-color: #7fffd4; /* ছবির মতো হালকা অ্যাকুয়া কালার */
+    margin-bottom: 20px;       /* দুটি বক্সের মাঝের দূরত্ব */
+    padding: 25px;            /* বক্সের ভেতরের কন্টেন্টের দূরত্ব */
+    border-radius: 8px;       /* কোণাগুলো সামান্য গোল করার জন্য */
+    
+    /* Box Shadow - সুন্দর দেখানোর জন্য সামান্য শ্যাডো */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    
+    /* Border (ঐচ্ছিক) */
+    border: 1px solid #66e0b8;
+}
+
+.article h2 {
+    margin-top: 0;            /* শিরোনামের উপরের বাড়তি জায়গা কমানো */
+    color: #1a1a1a;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.article p {
+    margin-bottom: 0;
+    line-height: 1.6;         /* লাইনগুলোর মাঝে গ্যাপ যাতে পড়তে সহজ হয় */
+    color: #333;
+}
