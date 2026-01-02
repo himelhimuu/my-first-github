@@ -20,7 +20,7 @@ body {
     box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
     
     /* Border (ঐচ্ছিক) */
-    border: 1px solid #66e0b8;
+    border: none;
 }
 
 .article h2 {
